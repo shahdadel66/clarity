@@ -1,0 +1,32 @@
+
+/* (Mobile/Tablets)  */
+/* @media (max-width: 991px) {
+    .icon-box {
+        margin-right: 10px !important; 
+        padding: 5px !important;
+    }
+    .menu-item span {
+        font-size: 14px;
+    }
+}
+@media (max-width: 991px) {
+    .megamenu {
+        width: 100% !important;
+        position: static !important;
+        box-shadow: none !important;
+        padding: 15px !important;
+        transform: none !important;
+        border: none !important;
+    }
+
+    .megamenu .row {
+        display: block; 
+    }
+
+    .megamenu .col-lg-4 {
+        width: 100%;
+        border: none !important; 
+        padding: 0 !important;
+        margin-bottom: 20px;
+    }
+} */
